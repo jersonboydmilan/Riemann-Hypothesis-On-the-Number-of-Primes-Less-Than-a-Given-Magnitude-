@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: >-
+  weil-harness: a validated high-precision implementation of the
+  Weil explicit formula, with documented numerical failure modes
+message: >-
+  If you use this software, please cite it using the metadata
+  from this file.
+type: software
+authors:
+  - given-names: Jerson Boyd
+    family-names: Milan
+    website: 'https://jersonboydmilan.com'
+abstract: >-
+  A high-precision implementation of the Weil explicit formula and
+  its associated quadratic form, validated against a direct sum over
+  true zeta zeros (residuals 2.1e-18 scalar, 1.7e-15 on the form).
+  Includes sum-of-squares positivity certificates on finite bases, a
+  Davenport-Heilbronn off-line zero used as a filter for proposed
+  arguments, and a verification of Robin's inequality over colossally
+  abundant numbers. The repository makes no claim about the Riemann
+  Hypothesis; it documents four numerical findings that appeared real,
+  passed their first diagnostic, and were subsequently shown to be
+  artifacts, together with the controls that killed them.
+keywords:
+  - Riemann hypothesis
+  - Weil explicit formula
+  - analytic number theory
+  - high-precision arithmetic
+  - numerical reproducibility
+license: MIT
