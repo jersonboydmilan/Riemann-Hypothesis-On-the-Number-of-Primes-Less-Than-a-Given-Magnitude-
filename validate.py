@@ -16,10 +16,12 @@ false counterexample to RH (lambda_min = -208) produced by a prime-sum
 truncation that a condition-number diagnostic had cleared.
 
 Run this after touching weilform.py.  A residual that does not improve when
-you raise `dps` is a truncation error, not a rounding error.
+you raise `dps` is a truncation error, not a rounding error.  Exits non-zero
+on FAIL, so CI (.github/workflows/validate.yml) runs it on every push.
 """
 
 import math
+import sys
 
 from mpmath import mp, mpf, mpc, exp, sqrt, pi, log, quad, zetazero
 
@@ -99,3 +101,4 @@ if __name__ == "__main__":
     print()
     ok = (s < mpf(10) ** -12) and (f < mpf(10) ** -9)
     print("  VERDICT: %s" % ("PASS" if ok else "FAIL -- check your cutoffs"))
+    sys.exit(0 if ok else 1)
