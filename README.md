@@ -66,6 +66,9 @@ pip install -r requirements.txt
 python validate.py
 ```
 
+`validate.py` exits non-zero when either check fails, and CI runs it on every push and pull
+request (about 80 seconds).
+
 ## Results reproduced
 
 **Davenport–Heilbronn** — a function with a Dirichlet series, a functional
